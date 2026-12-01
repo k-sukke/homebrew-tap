@@ -1,25 +1,25 @@
 class Zem < Formula
   desc "Zephyr Environment Manager: declarative, isolated Zephyr RTOS environments"
   homepage "https://github.com/k-sukke/zem"
-  version "0.4.0"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/k-sukke/zem/releases/download/v0.4.0/zem-aarch64-apple-darwin.tar.xz"
-      sha256 "05d732b0406736025aeaa56b9e4fec5475b55d39f588d1d19e1a563b68bc077c"
+      url "https://github.com/k-sukke/zem/releases/download/v0.5.0/zem-aarch64-apple-darwin.tar.xz"
+      sha256 "b0011911ab1bc3f66386278e5f3bf0ff1226afc00711e5d23af0e2e5c8f54883"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/k-sukke/zem/releases/download/v0.4.0/zem-x86_64-apple-darwin.tar.xz"
-      sha256 "53c2a7fe42f49dadb735d381ee69f40ccf1f1be292890c0133c41b223fb8c502"
+      url "https://github.com/k-sukke/zem/releases/download/v0.5.0/zem-x86_64-apple-darwin.tar.xz"
+      sha256 "5f1c994aeb145f248ffc5450691f01d4f6c996ec7d67d756a595cf5a56fc326a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/k-sukke/zem/releases/download/v0.4.0/zem-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "c5afccb6bbb40ea52b9eee2e8e892645e4b39fb3200d3bc563fcb5caf691b878"
+      url "https://github.com/k-sukke/zem/releases/download/v0.5.0/zem-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "424a25ceea2769197456c79d644abd114a0f61729c5c4f3f359ca7a1c1343262"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/k-sukke/zem/releases/download/v0.4.0/zem-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "f9dec4f9f808d7a4dd42caa50634be055613672c38012243034bbaad5c0b990e"
+      url "https://github.com/k-sukke/zem/releases/download/v0.5.0/zem-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "fb0c9a62b482bbfcbbbc8b68cd925c4b3794cf586bfd25e9e55c272f7fdb7f01"
     end
   end
   license "MIT"
